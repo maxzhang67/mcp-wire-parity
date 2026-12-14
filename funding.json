@@ -1,0 +1,55 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.0.0.json",
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Maximilian Zhang",
+    "email": "max@lightbasetech.com",
+    "description": "Maintainer of the mcp-wire-parity open-source project.",
+    "webpageUrl": { "url": "https://github.com/maxzhang67/mcp-wire-parity" }
+  },
+  "projects": [
+    {
+      "guid": "mcp-wire-parity",
+      "name": "mcp-wire-parity",
+      "description": "TypeScript tools for grounded projections, REST and MCP parity checks, and replayable execution traces.",
+      "webpageUrl": { "url": "https://github.com/maxzhang67/mcp-wire-parity" },
+      "repositoryUrl": { "url": "https://github.com/maxzhang67/mcp-wire-parity" },
+      "licenses": ["spdx:MIT"],
+      "tags": ["ai-agents", "verification", "developer-tools"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "maintainer",
+        "type": "other",
+        "address": "mailto:max@lightbasetech.com",
+        "description": "Contact the maintainer to discuss funding arrangements."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "verification-benchmarks",
+        "status": "active",
+        "name": "Open-source AI agent verification benchmarks",
+        "description": "Develop and document reproducible benchmarks for data grounding, transport parity, and replay.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": ["maintainer"]
+      },
+      {
+        "guid": "maintenance",
+        "status": "active",
+        "name": "Project maintenance",
+        "description": "Support issue triage, regression testing, documentation, and ongoing compatibility work.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "monthly",
+        "channels": ["maintainer"]
+      }
+    ]
+  }
+}

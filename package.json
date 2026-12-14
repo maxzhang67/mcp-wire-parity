@@ -1,0 +1,53 @@
+{
+  "name": "mcp-wire-parity",
+  "version": "0.1.0",
+  "description": "Deterministic zero-hallucination data projection, REST-to-MCP dual-transport authorization & behavioral parity verification, and hash-chained replayable execution traces for AI agents.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "mcp-wire-parity": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/examples/demo.js",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "verification",
+    "zero-hallucination",
+    "grounded-projection",
+    "differential-testing",
+    "rbac",
+    "audit-trail",
+    "deterministic-replay"
+  ],
+  "author": "Maximilian Zhang <max@lightbasetech.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maxzhang67/mcp-wire-parity.git"
+  },
+  "bugs": {
+    "url": "https://github.com/maxzhang67/mcp-wire-parity/issues"
+  },
+  "homepage": "https://github.com/maxzhang67/mcp-wire-parity#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
